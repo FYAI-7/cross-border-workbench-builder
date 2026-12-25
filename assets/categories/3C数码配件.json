@@ -1,0 +1,762 @@
+{
+  "label": "3C数码配件",
+  "products": [
+    {
+      "sku": "YB-001",
+      "nameZh": "磁吸无线充电宝 10000mAh",
+      "nameEn": "Magnetic Power Bank 10000mAh",
+      "spec": "10000mAh，磁吸 15W",
+      "material": "ABS + 锂电池",
+      "materialEn": "ABS, lithium battery",
+      "weightG": 210,
+      "purchaseCny": 58,
+      "firstLegCny": 9,
+      "lastLegCny": 11,
+      "suggestedPriceUsd": 39.99,
+      "supplier": "深圳移动电源厂",
+      "tone": "blue",
+      "mark": "壶",
+      "pop": 0.14,
+      "sellingZh": [
+        "磁吸贴合，一放即充",
+        "15W 快充，效率更高",
+        "10000mAh，够用一天",
+        "数显电量，一目了然",
+        "轻薄便携，可上飞机"
+      ],
+      "keywordsZh": [
+        "磁吸充电宝",
+        "无线充",
+        "快充",
+        "移动电源"
+      ],
+      "bulletsEn": [
+        "Snaps on magnetically, charges instantly.",
+        "15W fast wireless charging.",
+        "10000mAh for a full day of use.",
+        "Digital battery display.",
+        "Airline-safe, slim and light."
+      ],
+      "keywordsEn": [
+        "magnetic power bank",
+        "wireless charger 15W",
+        "10000mAh power bank",
+        "MagSafe power bank"
+      ]
+    },
+    {
+      "sku": "YB-002",
+      "nameZh": "编织快充数据线 2m",
+      "nameEn": "Braided Fast Charging Cable 2m",
+      "spec": "2m，60W，Type-C",
+      "material": "尼龙编织 + TPE",
+      "materialEn": "nylon braid, TPE",
+      "weightG": 80,
+      "purchaseCny": 9,
+      "firstLegCny": 2.5,
+      "lastLegCny": 4,
+      "suggestedPriceUsd": 9.99,
+      "supplier": "东莞线材",
+      "tone": "teal",
+      "mark": "壶",
+      "pop": 0.08,
+      "sellingZh": [
+        "60W 快充，充电更快",
+        "尼龙编织，抗拉耐折",
+        "2m 加长，床上也能用",
+        "接口加固，不易断裂",
+        "兼容多设备"
+      ],
+      "keywordsZh": [
+        "快充数据线",
+        "编织线",
+        "Type-C",
+        "60W"
+      ],
+      "bulletsEn": [
+        "60W fast charging.",
+        "Nylon braid resists tangles and frays.",
+        "2m length reaches from bed to desk.",
+        "Reinforced connector lasts longer.",
+        "Works with phones, tablets and laptops."
+      ],
+      "keywordsEn": [
+        "braided charging cable",
+        "60W USB C cable",
+        "fast charge cable 2m",
+        "durable USB C cord"
+      ]
+    },
+    {
+      "sku": "YB-003",
+      "nameZh": "手机支架 桌面折叠",
+      "nameEn": "Foldable Phone Stand",
+      "spec": "折叠式，多角度",
+      "material": "铝合金 + ABS",
+      "materialEn": "aluminum alloy, ABS",
+      "weightG": 120,
+      "purchaseCny": 14,
+      "firstLegCny": 3.5,
+      "lastLegCny": 5,
+      "suggestedPriceUsd": 12.99,
+      "supplier": "深圳五金",
+      "tone": "purple",
+      "mark": "垫",
+      "pop": 0.13,
+      "sellingZh": [
+        "多档角度可调",
+        "铝合金，稳固不晃",
+        "折叠便携，出差好带",
+        "留充电口，边充边看",
+        "防滑垫，保护手机"
+      ],
+      "keywordsZh": [
+        "手机支架",
+        "桌面",
+        "折叠",
+        "铝合金"
+      ],
+      "bulletsEn": [
+        "Multiple viewing angles.",
+        "Aluminum build, stable and sturdy.",
+        "Folds flat for travel.",
+        "Charging port stays accessible.",
+        "Non-slip pads protect your phone."
+      ],
+      "keywordsEn": [
+        "foldable phone stand",
+        "aluminum phone holder",
+        "desktop phone stand",
+        "adjustable phone mount"
+      ]
+    },
+    {
+      "sku": "YB-004",
+      "nameZh": "蓝牙耳机 TWS 降噪",
+      "nameEn": "TWS Earbuds with ANC",
+      "spec": "主动降噪，续航 30h",
+      "material": "ABS + 硅胶耳塞",
+      "materialEn": "ABS, silicone tips",
+      "weightG": 95,
+      "purchaseCny": 65,
+      "firstLegCny": 8,
+      "lastLegCny": 10,
+      "suggestedPriceUsd": 45.99,
+      "supplier": "东莞声学",
+      "tone": "pink",
+      "mark": "垫",
+      "pop": 0.05,
+      "sellingZh": [
+        "主动降噪，通勤更安静",
+        "续航 30 小时",
+        "IPX5 防水，运动可用",
+        "开盖即连，配对快",
+        "低延迟，视频同步"
+      ],
+      "keywordsZh": [
+        "蓝牙耳机",
+        "降噪",
+        "TWS",
+        "防水"
+      ],
+      "bulletsEn": [
+        "Active noise cancellation.",
+        "30-hour total playtime.",
+        "IPX5 water resistant for workouts.",
+        "Instant pairing on lid open.",
+        "Low latency for video."
+      ],
+      "keywordsEn": [
+        "TWS earbuds",
+        "ANC wireless earbuds",
+        "Bluetooth earphones",
+        "waterproof earbuds"
+      ]
+    },
+    {
+      "sku": "YB-005",
+      "nameZh": "车载手机支架 出风口",
+      "nameEn": "Car Vent Phone Mount",
+      "spec": "出风口式，360°旋转",
+      "material": "ABS + 硅胶",
+      "materialEn": "ABS, silicone",
+      "weightG": 105,
+      "purchaseCny": 13,
+      "firstLegCny": 3,
+      "lastLegCny": 5,
+      "suggestedPriceUsd": 11.99,
+      "supplier": "深圳车载用品",
+      "tone": "orange",
+      "mark": "带",
+      "pop": 0.1,
+      "sellingZh": [
+        "卡扣稳固，颠簸不掉",
+        "360° 旋转，横竖屏都行",
+        "单手取放，开车方便",
+        "不挡出风口",
+        "兼容大屏手机"
+      ],
+      "keywordsZh": [
+        "车载支架",
+        "出风口",
+        "手机架",
+        "导航"
+      ],
+      "bulletsEn": [
+        "Secure grip, stays put on bumpy roads.",
+        "360° rotation for any orientation.",
+        "One-hand release for easy access.",
+        "Does not block airflow.",
+        "Fits large phones and cases."
+      ],
+      "keywordsEn": [
+        "car vent phone mount",
+        "car phone holder",
+        "360 rotate car mount",
+        "navigation phone stand"
+      ]
+    },
+    {
+      "sku": "YB-006",
+      "nameZh": "USB-C 多口充电器 65W",
+      "nameEn": "65W Multi-Port USB-C Charger",
+      "spec": "65W，3 口",
+      "material": "PC 阻燃材料",
+      "materialEn": "flame-retardant PC",
+      "weightG": 130,
+      "purchaseCny": 48,
+      "firstLegCny": 7,
+      "lastLegCny": 9,
+      "suggestedPriceUsd": 34.99,
+      "supplier": "深圳电源厂",
+      "tone": "green",
+      "mark": "绳",
+      "pop": 0.1,
+      "sellingZh": [
+        "65W 大功率，多设备同充",
+        "三口输出，手机笔记本都能充",
+        "GaN 芯片，体积小",
+        "多重安全保护",
+        "折叠插头，便携"
+      ],
+      "keywordsZh": [
+        "充电器",
+        "65W",
+        "多口",
+        "GaN"
+      ],
+      "bulletsEn": [
+        "65W output charges multiple devices.",
+        "Three ports for phone and laptop.",
+        "GaN chip, compact size.",
+        "Multiple safety protections.",
+        "Foldable plug for travel."
+      ],
+      "keywordsEn": [
+        "65W USB C charger",
+        "GaN charger",
+        "multi port charger",
+        "laptop wall charger"
+      ]
+    },
+    {
+      "sku": "YB-007",
+      "nameZh": "键盘手托 记忆棉",
+      "nameEn": "Memory Foam Wrist Rest",
+      "spec": "加长款，慢回弹",
+      "material": "记忆棉 + 布面",
+      "materialEn": "memory foam, fabric",
+      "weightG": 180,
+      "purchaseCny": 12,
+      "firstLegCny": 3.5,
+      "lastLegCny": 5,
+      "suggestedPriceUsd": 10.99,
+      "supplier": "义乌办公用品",
+      "tone": "blue",
+      "mark": "轴",
+      "pop": 0.07,
+      "sellingZh": [
+        "慢回弹，贴合手腕",
+        "加长设计，全掌支撑",
+        "防滑底，不移位",
+        "透气布面，不闷汗",
+        "办公久坐更舒适"
+      ],
+      "keywordsZh": [
+        "键盘手托",
+        "记忆棉",
+        "腕托",
+        "办公"
+      ],
+      "bulletsEn": [
+        "Slow-rebound memory foam.",
+        "Extended length supports whole palm.",
+        "Non-slip base stays in place.",
+        "Breathable fabric keeps hands dry.",
+        "Comfort for long work sessions."
+      ],
+      "keywordsEn": [
+        "memory foam wrist rest",
+        "keyboard palm rest",
+        "ergonomic wrist support",
+        "desk wrist pad"
+      ]
+    },
+    {
+      "sku": "YB-008",
+      "nameZh": "笔记本散热支架",
+      "nameEn": "Laptop Cooling Stand",
+      "spec": "6 档可调，带风扇",
+      "material": "铝合金",
+      "materialEn": "aluminum alloy",
+      "weightG": 620,
+      "purchaseCny": 36,
+      "firstLegCny": 9,
+      "lastLegCny": 12,
+      "suggestedPriceUsd": 27.99,
+      "supplier": "东莞五金",
+      "tone": "red",
+      "mark": "护",
+      "pop": 0.05,
+      "sellingZh": [
+        "铝合金，散热快",
+        "6 档高度可调",
+        "双风扇，静音散热",
+        "折叠便携",
+        "留 USB 口，不挡接口"
+      ],
+      "keywordsZh": [
+        "笔记本支架",
+        "散热",
+        "铝合金",
+        "电脑架"
+      ],
+      "bulletsEn": [
+        "Aluminum body dissipates heat.",
+        "Six adjustable heights.",
+        "Dual quiet cooling fans.",
+        "Folds for easy carrying.",
+        "USB ports stay accessible."
+      ],
+      "keywordsEn": [
+        "laptop cooling stand",
+        "aluminum laptop stand",
+        "adjustable laptop riser",
+        "laptop fan stand"
+      ]
+    },
+    {
+      "sku": "YB-009",
+      "nameZh": "Type-C 扩展坞 6合1",
+      "nameEn": "6-in-1 USB-C Hub",
+      "spec": "HDMI/USB/SD/网口",
+      "material": "铝合金外壳",
+      "materialEn": "aluminum shell",
+      "weightG": 110,
+      "purchaseCny": 52,
+      "firstLegCny": 8,
+      "lastLegCny": 10,
+      "suggestedPriceUsd": 38.99,
+      "supplier": "深圳数码配件",
+      "tone": "teal",
+      "mark": "巾",
+      "pop": 0.09,
+      "sellingZh": [
+        "一线扩展 6 个接口",
+        "4K HDMI 输出",
+        "高速读卡，传图快",
+        "千兆网口，稳定上网",
+        "即插即用，免驱动"
+      ],
+      "keywordsZh": [
+        "扩展坞",
+        "Type-C",
+        "HDMI",
+        "读卡器"
+      ],
+      "bulletsEn": [
+        "Six ports in one compact hub.",
+        "4K HDMI output.",
+        "Fast SD/TF card reader.",
+        "Gigabit Ethernet port.",
+        "Plug and play, no driver."
+      ],
+      "keywordsEn": [
+        "USB C hub",
+        "6 in 1 adapter",
+        "HDMI USB C hub",
+        "laptop dock station"
+      ]
+    },
+    {
+      "sku": "YB-010",
+      "nameZh": "手机镜头保护膜 3片",
+      "nameEn": "Camera Lens Protector 3-Pack",
+      "spec": "3 片，高清",
+      "material": "钢化玻璃",
+      "materialEn": "tempered glass",
+      "weightG": 40,
+      "purchaseCny": 6,
+      "firstLegCny": 1.5,
+      "lastLegCny": 3,
+      "suggestedPriceUsd": 6.99,
+      "supplier": "东莞玻璃厂",
+      "tone": "blue",
+      "mark": "包",
+      "pop": 0.08,
+      "sellingZh": [
+        "高清透光，不影响拍照",
+        "9H 硬度，防刮耐磨",
+        "防指纹涂层",
+        "贴合精准，不翘边",
+        "安装简单，带工具"
+      ],
+      "keywordsZh": [
+        "镜头膜",
+        "钢化玻璃",
+        "手机膜",
+        "防刮"
+      ],
+      "bulletsEn": [
+        "HD clarity, no effect on photos.",
+        "9H hardness resists scratches.",
+        "Oleophobic coating repels fingerprints.",
+        "Precise fit, no lifting.",
+        "Easy install with included tools."
+      ],
+      "keywordsEn": [
+        "camera lens protector",
+        "tempered glass lens cover",
+        "phone lens film",
+        "scratch resistant protector"
+      ]
+    },
+    {
+      "sku": "YB-011",
+      "nameZh": "桌面理线盒",
+      "nameEn": "Desktop Cable Management Box",
+      "spec": "大号，带盖",
+      "material": "ABS 塑料",
+      "materialEn": "ABS plastic",
+      "weightG": 340,
+      "purchaseCny": 16,
+      "firstLegCny": 5,
+      "lastLegCny": 7,
+      "suggestedPriceUsd": 13.99,
+      "supplier": "台州塑业",
+      "tone": "purple",
+      "mark": "砖",
+      "pop": 0.03,
+      "sellingZh": [
+        "藏起杂乱电线",
+        "带盖设计，美观整洁",
+        "侧面开孔，散热好",
+        "大容量，插排也能放",
+        "圆角设计，不刮手"
+      ],
+      "keywordsZh": [
+        "理线盒",
+        "桌面收纳",
+        "电线整理",
+        "插排盒"
+      ],
+      "bulletsEn": [
+        "Hides messy cables.",
+        "Lid keeps desktop tidy.",
+        "Side vents for heat dissipation.",
+        "Large enough for power strips.",
+        "Rounded edges, safe to touch."
+      ],
+      "keywordsEn": [
+        "cable management box",
+        "desk cable organizer",
+        "cord hide box",
+        "power strip cover"
+      ]
+    },
+    {
+      "sku": "YB-012",
+      "nameZh": "无线鼠标 静音",
+      "nameEn": "Silent Wireless Mouse",
+      "spec": "2.4G + 蓝牙双模",
+      "material": "ABS",
+      "materialEn": "ABS",
+      "weightG": 90,
+      "purchaseCny": 20,
+      "firstLegCny": 4,
+      "lastLegCny": 6,
+      "suggestedPriceUsd": 16.99,
+      "supplier": "深圳外设厂",
+      "tone": "teal",
+      "mark": "杯",
+      "pop": 0.08,
+      "sellingZh": [
+        "静音按键，办公不扰人",
+        "双模连接，多设备切换",
+        "续航 6 个月",
+        "人体工学，握感舒适",
+        "即插即用，免驱动"
+      ],
+      "keywordsZh": [
+        "无线鼠标",
+        "静音",
+        "蓝牙",
+        "办公"
+      ],
+      "bulletsEn": [
+        "Silent clicks for quiet offices.",
+        "Dual-mode 2.4G + Bluetooth.",
+        "6-month battery life.",
+        "Ergonomic shape for comfort.",
+        "Plug and play, no driver."
+      ],
+      "keywordsEn": [
+        "silent wireless mouse",
+        "Bluetooth mouse",
+        "dual mode mouse",
+        "office quiet mouse"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "surveyId": "s1",
+      "name": "ChargeFast 磁吸充电宝",
+      "priceCny": 189,
+      "rating": 4.6,
+      "reviews": 4100,
+      "sellingPoints": "磁吸 15W / 10000mAh / 数显",
+      "keywords": [
+        "磁吸充电宝",
+        "快充",
+        "移动电源"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "偏重",
+        "发热略明显"
+      ],
+      "imageStyle": "深色科技感 + 手机贴合"
+    },
+    {
+      "surveyId": "s1",
+      "name": "CablePro 编织快充线 2m",
+      "priceCny": 45,
+      "rating": 4.7,
+      "reviews": 5600,
+      "sellingPoints": "60W / 编织 / 2m",
+      "keywords": [
+        "快充线",
+        "编织",
+        "Type-C"
+      ],
+      "shipping": "国内直发 7-12 天",
+      "badReviews": [
+        "接头偏大",
+        "颜色少"
+      ],
+      "imageStyle": "纯色背景 + 线材特写"
+    },
+    {
+      "surveyId": "s2",
+      "name": "DeskMate 65W 多口充电器",
+      "priceCny": 159,
+      "rating": 4.6,
+      "reviews": 2300,
+      "sellingPoints": "GaN / 65W / 3口",
+      "keywords": [
+        "氮化镓",
+        "充电器",
+        "多口"
+      ],
+      "shipping": "海外仓 3-5 天",
+      "badReviews": [
+        "插脚略松",
+        "价格偏高"
+      ],
+      "imageStyle": "白底 + 接口特写"
+    },
+    {
+      "surveyId": "s2",
+      "name": "ErgoHome 记忆棉腕托",
+      "priceCny": 59,
+      "rating": 4.4,
+      "reviews": 1800,
+      "sellingPoints": "慢回弹 / 加长 / 防滑",
+      "keywords": [
+        "腕托",
+        "记忆棉",
+        "办公"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "夏天偏闷",
+        "尺寸偏宽"
+      ],
+      "imageStyle": "办公桌场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "TrailSip 运动水壶 600ml",
+      "priceCny": 69,
+      "rating": 4.3,
+      "reviews": 860,
+      "sellingPoints": "挤压饮水 / 轻量 / 防摔",
+      "keywords": [
+        "运动水壶",
+        "轻便",
+        "挤压",
+        "骑行"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "有塑料味",
+        "刻度易掉色"
+      ],
+      "imageStyle": "透明蓝 + 骑行场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "PeakDay 智能显示保温杯",
+      "priceCny": 199,
+      "rating": 4.1,
+      "reviews": 540,
+      "sellingPoints": "温度显示 / 保温 12h / 触控盖",
+      "keywords": [
+        "智能保温杯",
+        "温度显示",
+        "大容量"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "显示屏易进水",
+        "价格偏高"
+      ],
+      "imageStyle": "深灰科技感 + 数字温度"
+    },
+    {
+      "surveyId": "s2",
+      "name": "ZenFlow TPE 瑜伽垫 6mm",
+      "priceCny": 189,
+      "rating": 4.8,
+      "reviews": 4120,
+      "sellingPoints": "双面防滑 / 无胶味 / 加宽 68cm",
+      "keywords": [
+        "TPE瑜伽垫",
+        "防滑",
+        "加宽",
+        "无味"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "偏薄（跪膝硌）",
+        "边缘易卷"
+      ],
+      "imageStyle": "莫兰迪绿 + 体式场景"
+    },
+    {
+      "surveyId": "s2",
+      "name": "FlexMat 加厚瑜伽垫 10mm",
+      "priceCny": 129,
+      "rating": 4.6,
+      "reviews": 2380,
+      "sellingPoints": "加厚回弹 / 送绑带 / 性价比",
+      "keywords": [
+        "加厚瑜伽垫",
+        "初学者",
+        "NBR",
+        "回弹"
+      ],
+      "shipping": "海外仓 3–5 天",
+      "badReviews": [
+        "有轻微胶味",
+        "表面易留指甲印"
+      ],
+      "imageStyle": "纯白底 + 厚度对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "EcoGrip 天然橡胶瑜伽垫",
+      "priceCny": 299,
+      "rating": 4.7,
+      "reviews": 1540,
+      "sellingPoints": "天然橡胶 / 干湿防滑 / 环保",
+      "keywords": [
+        "天然橡胶",
+        "防滑",
+        "专业",
+        "环保"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "偏重",
+        "橡胶味初期明显"
+      ],
+      "imageStyle": "原木色 + 高端质感"
+    },
+    {
+      "surveyId": "s2",
+      "name": "LiteRoll 旅行瑜伽垫 1.5mm",
+      "priceCny": 139,
+      "rating": 4.5,
+      "reviews": 960,
+      "sellingPoints": "可折叠 / 超轻 0.9kg / 便携",
+      "keywords": [
+        "旅行瑜伽垫",
+        "折叠",
+        "轻薄",
+        "便携"
+      ],
+      "shipping": "国内直发 7–12 天",
+      "badReviews": [
+        "太薄不护膝",
+        "折痕明显"
+      ],
+      "imageStyle": "浅灰 + 展开折叠对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "PureForm NBR 瑜伽垫",
+      "priceCny": 99,
+      "rating": 4.3,
+      "reviews": 3120,
+      "sellingPoints": "便宜大碗 / 加厚 12mm / 多色",
+      "keywords": [
+        "NBR瑜伽垫",
+        "加厚",
+        "便宜",
+        "初学者"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "易划痕",
+        "用久了掉渣"
+      ],
+      "imageStyle": "糖果色多色拼图"
+    }
+  ],
+  "surveys": [
+    {
+      "category": "手机充电配件",
+      "keyword": "磁吸充电宝 快充线",
+      "opportunities": [
+        "差评“发热”→强调温控与安全认证",
+        "套装组合：充电宝+快充线",
+        "主图突出磁吸贴合瞬间"
+      ],
+      "verdict": "建议做",
+      "notes": "需求刚性，竞争激烈，靠细节和套装取胜。"
+    },
+    {
+      "category": "桌面办公数码",
+      "keyword": "多口充电器 腕托",
+      "opportunities": [
+        "GaN 是核心卖点，详情页讲清",
+        "针对“插脚松”做改良",
+        "办公场景组合销售"
+      ],
+      "verdict": "观望",
+      "notes": "需关注认证与售后，避免安全第一印象。"
+    }
+  ]
+}

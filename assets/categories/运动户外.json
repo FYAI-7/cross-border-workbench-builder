@@ -1,0 +1,793 @@
+{
+  "label": "运动户外",
+  "products": [
+    {
+      "sku": "YB-001",
+      "nameZh": "不锈钢保温运动水壶 32oz",
+      "nameEn": "Insulated Stainless Steel Sports Water Bottle 32oz",
+      "spec": "950ml / 32oz，口径 5.2cm，高 25cm",
+      "material": "304 不锈钢 + 粉末涂层",
+      "materialEn": "304 stainless steel, powder-coated",
+      "weightG": 380,
+      "purchaseCny": 28,
+      "firstLegCny": 6.5,
+      "lastLegCny": 9,
+      "suggestedPriceUsd": 21.99,
+      "supplier": "义乌恒达杯业",
+      "tone": "blue",
+      "mark": "壶",
+      "pop": 0.14,
+      "sellingZh": [
+        "双层真空保温保冷 24 小时",
+        "食品级 304 不锈钢，无 BPA",
+        "防漏翻盖 + 提手，单手开合",
+        "粉末喷涂防滑耐磨，多色可选",
+        "适配车载杯架与背包侧袋"
+      ],
+      "keywordsZh": [
+        "保温杯",
+        "运动水壶",
+        "大容量",
+        "不漏水",
+        "保温时长"
+      ],
+      "bulletsEn": [
+        "24-hour cold retention: double-wall vacuum insulation keeps drinks cold up to 24h and hot up to 12h.",
+        "Food-grade 304 stainless steel, BPA-free and built for daily use.",
+        "Leak-proof flip lid with carry handle — opens easily with one hand.",
+        "Powder-coated finish is sweat-proof, scratch-resistant and non-slip.",
+        "32oz capacity fits car cup holders and most backpack side pockets."
+      ],
+      "keywordsEn": [
+        "insulated water bottle",
+        "32oz sports bottle",
+        "stainless steel water bottle",
+        "vacuum flask",
+        "leakproof water bottle",
+        "gym water bottle"
+      ]
+    },
+    {
+      "sku": "YB-002",
+      "nameZh": "便携折叠运动水壶 750ml",
+      "nameEn": "Collapsible Soft Flask Water Bottle 750ml",
+      "spec": "750ml，折叠后高 12cm",
+      "material": "食品级 TPU + PP 壶盖",
+      "materialEn": "food-grade TPU, PP cap",
+      "weightG": 95,
+      "purchaseCny": 12.5,
+      "firstLegCny": 3.2,
+      "lastLegCny": 5.5,
+      "suggestedPriceUsd": 9.99,
+      "supplier": "东莞轻途户外",
+      "tone": "teal",
+      "mark": "壶",
+      "pop": 0.08,
+      "sellingZh": [
+        "可折叠收纳，折叠后仅 12cm",
+        "食品级 TPU 无异味，耐 -20℃~100℃",
+        "咬嘴式吸嘴，运动中单手饮水",
+        "宽口设计，方便加冰与清洗",
+        "附挂扣，可挂背包或腰带"
+      ],
+      "keywordsZh": [
+        "折叠水壶",
+        "软水壶",
+        "越野跑",
+        "便携",
+        "运动水壶"
+      ],
+      "bulletsEn": [
+        "Folds down to 12cm — rolls up small enough for a running vest or backpack pocket.",
+        "Food-grade TPU body, BPA-free, safe from -20°C to 100°C.",
+        "Bite valve lets you drink hands-free while running or hiking.",
+        "Wide mouth makes filling with ice and cleaning easy.",
+        "Carabiner clip attaches to backpacks, belts or bike frames."
+      ],
+      "keywordsEn": [
+        "collapsible water bottle",
+        "soft flask",
+        "foldable water bottle",
+        "trail running flask",
+        "TPU water bottle"
+      ]
+    },
+    {
+      "sku": "YB-003",
+      "nameZh": "TPE 防滑瑜伽垫 6mm",
+      "nameEn": "TPE Non-Slip Yoga Mat 6mm",
+      "spec": "183×61cm，厚 6mm",
+      "material": "TPE 环保发泡",
+      "materialEn": "eco-friendly TPE foam",
+      "weightG": 980,
+      "purchaseCny": 42,
+      "firstLegCny": 9.5,
+      "lastLegCny": 12,
+      "suggestedPriceUsd": 25.99,
+      "supplier": "南通悦动体育",
+      "tone": "purple",
+      "mark": "垫",
+      "pop": 0.13,
+      "sellingZh": [
+        "双面防滑纹理，干湿都稳",
+        "6mm 回弹缓冲，护膝护腕",
+        "无胶水热压工艺，低气味",
+        "附赠背带，卷收便携",
+        "正反双面可用，入门进阶通用"
+      ],
+      "keywordsZh": [
+        "瑜伽垫",
+        "TPE",
+        "防滑",
+        "6mm",
+        "健身垫"
+      ],
+      "bulletsEn": [
+        "Double-sided anti-slip texture keeps you stable on dry and sweaty surfaces.",
+        "6mm TPE cushion protects knees and wrists during floor work.",
+        "Heat-pressed without glue for low odor indoors.",
+        "Carry strap included — roll it up and go.",
+        "183×61cm size with reversible sides for yoga, pilates and stretching."
+      ],
+      "keywordsEn": [
+        "yoga mat",
+        "TPE yoga mat",
+        "non slip yoga mat",
+        "6mm yoga mat",
+        "fitness mat"
+      ]
+    },
+    {
+      "sku": "YB-004",
+      "nameZh": "加厚瑜伽垫 10mm NBR",
+      "nameEn": "Extra Thick NBR Yoga Mat 10mm",
+      "spec": "183×61cm，厚 10mm",
+      "material": "NBR 高密度发泡",
+      "materialEn": "high-density NBR foam",
+      "weightG": 1150,
+      "purchaseCny": 36,
+      "firstLegCny": 9,
+      "lastLegCny": 12.5,
+      "suggestedPriceUsd": 22.99,
+      "supplier": "南通悦动体育",
+      "tone": "pink",
+      "mark": "垫",
+      "pop": 0.05,
+      "sellingZh": [
+        "10mm 加厚，适合初学者与地面运动",
+        "高密度 NBR 回弹好，支撑稳",
+        "防水易清洁，一擦即净",
+        "加宽 61cm，翻身不越界",
+        "附收纳绑带"
+      ],
+      "keywordsZh": [
+        "加厚瑜伽垫",
+        "10mm",
+        "NBR",
+        "初学者",
+        "健身垫"
+      ],
+      "bulletsEn": [
+        "10mm extra-thick NBR foam cushions knees, hips and wrists for beginners.",
+        "High-density NBR rebounds well and keeps its shape.",
+        "Waterproof surface wipes clean in seconds.",
+        "61cm width gives extra room for side-to-side poses.",
+        "Carry strap included for easy storage and transport."
+      ],
+      "keywordsEn": [
+        "thick yoga mat",
+        "10mm yoga mat",
+        "NBR yoga mat",
+        "pilates mat",
+        "exercise mat"
+      ]
+    },
+    {
+      "sku": "YB-005",
+      "nameZh": "乳胶弹力带套装 5条装",
+      "nameEn": "Resistance Bands Set 5 Levels",
+      "spec": "5 条装，阻力 5–25 lbs",
+      "material": "天然乳胶",
+      "materialEn": "natural latex",
+      "weightG": 260,
+      "purchaseCny": 16,
+      "firstLegCny": 4.2,
+      "lastLegCny": 5.8,
+      "suggestedPriceUsd": 12.99,
+      "supplier": "青岛力健运动",
+      "tone": "orange",
+      "mark": "带",
+      "pop": 0.1,
+      "sellingZh": [
+        "5 档阻力，从热身到力量训练全覆盖",
+        "天然乳胶回弹好，不易断裂",
+        "附收纳袋与动作指南",
+        "轻巧便携，居家/出差/户外都能练",
+        "适合臀腿、肩背、拉伸康复训练"
+      ],
+      "keywordsZh": [
+        "弹力带",
+        "阻力带",
+        "乳胶",
+        "居家健身",
+        "套装"
+      ],
+      "bulletsEn": [
+        "Five resistance levels (5–25 lbs) cover warm-up, strength and rehab work.",
+        "Natural latex bands offer smooth, durable rebound.",
+        "Carry pouch and exercise guide included.",
+        "Lightweight set for home, travel, gym or outdoor training.",
+        "Great for glutes, legs, shoulders, back and stretching."
+      ],
+      "keywordsEn": [
+        "resistance bands",
+        "resistance bands set",
+        "latex workout bands",
+        "home gym equipment",
+        "exercise bands"
+      ]
+    },
+    {
+      "sku": "YB-006",
+      "nameZh": "无绳计数跳绳",
+      "nameEn": "Cordless Counting Jump Rope",
+      "spec": "绳长可调，含长短双绳",
+      "material": "PVC + 钢丝内芯 + ABS 手柄",
+      "materialEn": "PVC cord, steel core, ABS handles",
+      "weightG": 180,
+      "purchaseCny": 9.5,
+      "firstLegCny": 2.8,
+      "lastLegCny": 4.6,
+      "suggestedPriceUsd": 8.99,
+      "supplier": "义乌跃动体育",
+      "tone": "green",
+      "mark": "绳",
+      "pop": 0.1,
+      "sellingZh": [
+        "无绳/有绳双模式，室内也能跳",
+        "手柄 LED 计数，运动数据一目了然",
+        "绳长可调，成人儿童通用",
+        "轴承顺滑不绕绳",
+        "防滑手柄，久跳不累手"
+      ],
+      "keywordsZh": [
+        "跳绳",
+        "无绳跳绳",
+        "计数",
+        "室内健身",
+        "燃脂"
+      ],
+      "bulletsEn": [
+        "Dual mode: use cordless indoors or with the rope outdoors.",
+        "LED counter on the handles tracks jumps in real time.",
+        "Adjustable rope length fits adults and kids.",
+        "Smooth bearings prevent tangling and twisting.",
+        "Non-slip handles stay comfortable during long sessions."
+      ],
+      "keywordsEn": [
+        "jump rope",
+        "cordless jump rope",
+        "counting jump rope",
+        "skipping rope",
+        "fitness rope"
+      ]
+    },
+    {
+      "sku": "YB-007",
+      "nameZh": "EVA 泡沫轴 33cm",
+      "nameEn": "EVA Foam Roller 33cm",
+      "spec": "33×14cm",
+      "material": "EVA + PP 内芯",
+      "materialEn": "EVA foam with PP core",
+      "weightG": 520,
+      "purchaseCny": 18,
+      "firstLegCny": 5,
+      "lastLegCny": 6.8,
+      "suggestedPriceUsd": 14.99,
+      "supplier": "东莞轻途户外",
+      "tone": "blue",
+      "mark": "轴",
+      "pop": 0.07,
+      "sellingZh": [
+        "狼牙凸点深层放松筋膜",
+        "EVA 高密度，承重强不变形",
+        "中空内芯，轻便好携带",
+        "适合腿、背、肩颈放松",
+        "附收纳网袋"
+      ],
+      "keywordsZh": [
+        "泡沫轴",
+        "筋膜放松",
+        "狼牙棒",
+        "EVA",
+        "肌肉放松"
+      ],
+      "bulletsEn": [
+        "Multi-zone bumps target tight fascia and deep muscle knots.",
+        "High-density EVA holds its shape under heavy use.",
+        "Hollow PP core keeps it light enough to carry.",
+        "Rolls out legs, back, shoulders and neck after training.",
+        "Mesh carry bag included."
+      ],
+      "keywordsEn": [
+        "foam roller",
+        "EVA foam roller",
+        "muscle roller",
+        "myofascial release",
+        "fitness roller"
+      ]
+    },
+    {
+      "sku": "YB-008",
+      "nameZh": "运动护膝 一对装",
+      "nameEn": "Sports Knee Support Brace (Pair)",
+      "spec": "均码，一对装",
+      "material": "高弹针织 + 硅胶防滑条",
+      "materialEn": "stretch knit with silicone grip",
+      "weightG": 140,
+      "purchaseCny": 13,
+      "firstLegCny": 3.6,
+      "lastLegCny": 5,
+      "suggestedPriceUsd": 11.99,
+      "supplier": "扬州康护",
+      "tone": "red",
+      "mark": "护",
+      "pop": 0.05,
+      "sellingZh": [
+        "硅胶防滑条，运动不移位",
+        "高弹透气针织，久戴不闷",
+        "环绕加压，稳定髌骨",
+        "一对装，左右通用",
+        "适合跑步、深蹲、登山、篮球"
+      ],
+      "keywordsZh": [
+        "护膝",
+        "运动护膝",
+        "跑步护膝",
+        "一对装",
+        "膝盖保护"
+      ],
+      "bulletsEn": [
+        "Silicone anti-slip strips keep the brace in place during runs.",
+        "Breathable stretch knit stays comfortable for long wear.",
+        "Circular compression supports and stabilizes the kneecap.",
+        "Sold as a pair — one size fits most, left and right universal.",
+        "Suitable for running, squats, hiking, basketball and daily support."
+      ],
+      "keywordsEn": [
+        "knee brace",
+        "knee support",
+        "sports knee sleeve",
+        "compression knee pad",
+        "running knee brace"
+      ]
+    },
+    {
+      "sku": "YB-009",
+      "nameZh": "速干运动毛巾",
+      "nameEn": "Quick Dry Sports Towel",
+      "spec": "80×35cm",
+      "material": "超细纤维",
+      "materialEn": "microfiber",
+      "weightG": 110,
+      "purchaseCny": 7.8,
+      "firstLegCny": 2.2,
+      "lastLegCny": 3.8,
+      "suggestedPriceUsd": 7.99,
+      "supplier": "高阳棉纺",
+      "tone": "teal",
+      "mark": "巾",
+      "pop": 0.09,
+      "sellingZh": [
+        "超细纤维速干，吸水快",
+        "轻薄便携，不占包",
+        "附挂扣，可挂背包",
+        "柔软亲肤，不掉毛",
+        "适合健身、跑步、游泳、旅行"
+      ],
+      "keywordsZh": [
+        "运动毛巾",
+        "速干毛巾",
+        "健身毛巾",
+        "吸汗",
+        "便携"
+      ],
+      "bulletsEn": [
+        "Microfiber fabric absorbs sweat fast and dries quickly.",
+        "Lightweight and compact — takes up almost no bag space.",
+        "Hanging loop lets you clip it to a backpack or gym bag.",
+        "Soft, lint-free and gentle on skin.",
+        "Great for gym, running, swimming, yoga and travel."
+      ],
+      "keywordsEn": [
+        "sports towel",
+        "quick dry towel",
+        "microfiber gym towel",
+        "sweat towel",
+        "travel towel"
+      ]
+    },
+    {
+      "sku": "YB-010",
+      "nameZh": "跑步腰包 防水",
+      "nameEn": "Waterproof Running Waist Pack",
+      "spec": "27×13cm，可放 6.7 寸手机",
+      "material": "防水尼龙 + TPU",
+      "materialEn": "water-resistant nylon, TPU",
+      "weightG": 150,
+      "purchaseCny": 11,
+      "firstLegCny": 3,
+      "lastLegCny": 4.5,
+      "suggestedPriceUsd": 10.99,
+      "supplier": "广州途步箱包",
+      "tone": "blue",
+      "mark": "包",
+      "pop": 0.08,
+      "sellingZh": [
+        "防泼水尼龙，汗雨天不怕",
+        "贴合腰身不晃动，跑步不坠",
+        "耳机孔 + 反光条，夜跑更安全",
+        "可放手机、钥匙、能量胶",
+        "男女通用，可调节腰带"
+      ],
+      "keywordsZh": [
+        "跑步腰包",
+        "运动腰包",
+        "防水",
+        "手机包",
+        "夜跑"
+      ],
+      "bulletsEn": [
+        "Water-resistant nylon keeps your phone and keys dry in light rain and sweat.",
+        "Slim, stretch fit stays close to the waist without bouncing.",
+        "Earphone port and reflective strip make night runs safer.",
+        "Fits phones up to 6.7 inches plus keys and energy gels.",
+        "Adjustable belt fits both men and women."
+      ],
+      "keywordsEn": [
+        "running belt",
+        "waist pack",
+        "phone holder running",
+        "waterproof waist bag",
+        "sports fanny pack"
+      ]
+    },
+    {
+      "sku": "YB-011",
+      "nameZh": "瑜伽砖 2块装",
+      "nameEn": "Yoga Blocks 2 Pack",
+      "spec": "23×15×7.5cm，2 块装",
+      "material": "高密度 EVA",
+      "materialEn": "high-density EVA",
+      "weightG": 600,
+      "purchaseCny": 14,
+      "firstLegCny": 4,
+      "lastLegCny": 6.2,
+      "suggestedPriceUsd": 12.99,
+      "supplier": "南通悦动体育",
+      "tone": "purple",
+      "mark": "砖",
+      "pop": 0.03,
+      "sellingZh": [
+        "高密度 EVA，承重稳不塌",
+        "边缘打磨圆角，防磕碰",
+        "两块装，动作辅助/垫高都够用",
+        "轻便防水，易清洁",
+        "适合瑜伽、普拉提、拉伸"
+      ],
+      "keywordsZh": [
+        "瑜伽砖",
+        "EVA",
+        "拉伸辅助",
+        "两块装",
+        "普拉提"
+      ],
+      "bulletsEn": [
+        "High-density EVA supports body weight without collapsing.",
+        "Rounded edges reduce knocks and scratches.",
+        "Two blocks per pack — enough for support and height work.",
+        "Lightweight and water-resistant, easy to wipe clean.",
+        "For yoga, pilates, stretching and studio practice."
+      ],
+      "keywordsEn": [
+        "yoga blocks",
+        "EVA yoga block",
+        "yoga prop",
+        "stretching block",
+        "pilates block"
+      ]
+    },
+    {
+      "sku": "YB-012",
+      "nameZh": "冷感运动水杯 600ml",
+      "nameEn": "Cooling Sports Water Bottle 600ml",
+      "spec": "600ml",
+      "material": "Tritan + 冷感涂层",
+      "materialEn": "Tritan with cooling coating",
+      "weightG": 130,
+      "purchaseCny": 15,
+      "firstLegCny": 3.5,
+      "lastLegCny": 5.2,
+      "suggestedPriceUsd": 11.99,
+      "supplier": "义乌恒达杯业",
+      "tone": "teal",
+      "mark": "杯",
+      "pop": 0.08,
+      "sellingZh": [
+        "冷感涂层，握持久了更清凉",
+        "Tritan 材质，耐摔无异味",
+        "弹跳盖 + 锁扣，一按即开",
+        "带刻度，方便记录饮水量",
+        "可放冰块，宽口易清洗"
+      ],
+      "keywordsZh": [
+        "冷感水杯",
+        "运动水杯",
+        "Tritan",
+        "600ml",
+        "健身房"
+      ],
+      "bulletsEn": [
+        "Cooling-coated surface feels refreshing during hot workouts.",
+        "Tritan body is shatter-resistant and odor-free.",
+        "One-touch flip lid with lock keeps the bottle leak-proof.",
+        "Measurement marks help you track daily water intake.",
+        "Wide mouth fits ice cubes and makes cleaning easy."
+      ],
+      "keywordsEn": [
+        "cooling water bottle",
+        "sports water bottle 600ml",
+        "Tritan bottle",
+        "gym bottle",
+        "cold feeling bottle"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "surveyId": "s1",
+      "name": "FrostPeak 32oz 真空保温杯",
+      "priceCny": 165,
+      "rating": 4.7,
+      "reviews": 3256,
+      "sellingPoints": "保温保冷 24h / 轻量便携 / 防漏",
+      "keywords": [
+        "保温时长",
+        "大容量",
+        "不漏水",
+        "轻便"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "保温一般（约 8 小时后变温）",
+        "杯盖有异味",
+        "涂层易刮花"
+      ],
+      "imageStyle": "深蓝纯底 + 冰块飞溅场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "AquaFlow 运动水壶 750ml",
+      "priceCny": 79,
+      "rating": 4.6,
+      "reviews": 2981,
+      "sellingPoints": "轻量便携 / 单手开盖 / 颜色多",
+      "keywords": [
+        "轻便",
+        "运动水壶",
+        "防漏",
+        "大容量"
+      ],
+      "shipping": "国内直发 7–12 天",
+      "badReviews": [
+        "壶身偏软",
+        "吸嘴容易进水"
+      ],
+      "imageStyle": "浅蓝渐变 + 户外跑步场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "ThermoGo 大容量保温壶 1200ml",
+      "priceCny": 129,
+      "rating": 4.5,
+      "reviews": 1672,
+      "sellingPoints": "大容量 / 保温 18h / 提手",
+      "keywords": [
+        "大容量",
+        "保温杯",
+        "车载",
+        "户外"
+      ],
+      "shipping": "海外仓 3–5 天",
+      "badReviews": [
+        "偏重",
+        "放不进杯架"
+      ],
+      "imageStyle": "白底 + 容量对比图"
+    },
+    {
+      "surveyId": "s1",
+      "name": "ChillMate 32oz 吸管保温杯",
+      "priceCny": 159,
+      "rating": 4.4,
+      "reviews": 1120,
+      "sellingPoints": "吸管双饮 / 防漏 / 提手",
+      "keywords": [
+        "吸管杯",
+        "保温杯",
+        "车载",
+        "轻便"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "吸管难洗",
+        "倒放时易漏水"
+      ],
+      "imageStyle": "马卡龙色系 + 女生手持"
+    },
+    {
+      "surveyId": "s1",
+      "name": "TrailSip 运动水壶 600ml",
+      "priceCny": 69,
+      "rating": 4.3,
+      "reviews": 860,
+      "sellingPoints": "挤压饮水 / 轻量 / 防摔",
+      "keywords": [
+        "运动水壶",
+        "轻便",
+        "挤压",
+        "骑行"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "有塑料味",
+        "刻度易掉色"
+      ],
+      "imageStyle": "透明蓝 + 骑行场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "PeakDay 智能显示保温杯",
+      "priceCny": 199,
+      "rating": 4.1,
+      "reviews": 540,
+      "sellingPoints": "温度显示 / 保温 12h / 触控盖",
+      "keywords": [
+        "智能保温杯",
+        "温度显示",
+        "大容量"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "显示屏易进水",
+        "价格偏高"
+      ],
+      "imageStyle": "深灰科技感 + 数字温度"
+    },
+    {
+      "surveyId": "s2",
+      "name": "ZenFlow TPE 瑜伽垫 6mm",
+      "priceCny": 189,
+      "rating": 4.8,
+      "reviews": 4120,
+      "sellingPoints": "双面防滑 / 无胶味 / 加宽 68cm",
+      "keywords": [
+        "TPE瑜伽垫",
+        "防滑",
+        "加宽",
+        "无味"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "偏薄（跪膝硌）",
+        "边缘易卷"
+      ],
+      "imageStyle": "莫兰迪绿 + 体式场景"
+    },
+    {
+      "surveyId": "s2",
+      "name": "FlexMat 加厚瑜伽垫 10mm",
+      "priceCny": 129,
+      "rating": 4.6,
+      "reviews": 2380,
+      "sellingPoints": "加厚回弹 / 送绑带 / 性价比",
+      "keywords": [
+        "加厚瑜伽垫",
+        "初学者",
+        "NBR",
+        "回弹"
+      ],
+      "shipping": "海外仓 3–5 天",
+      "badReviews": [
+        "有轻微胶味",
+        "表面易留指甲印"
+      ],
+      "imageStyle": "纯白底 + 厚度对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "EcoGrip 天然橡胶瑜伽垫",
+      "priceCny": 299,
+      "rating": 4.7,
+      "reviews": 1540,
+      "sellingPoints": "天然橡胶 / 干湿防滑 / 环保",
+      "keywords": [
+        "天然橡胶",
+        "防滑",
+        "专业",
+        "环保"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "偏重",
+        "橡胶味初期明显"
+      ],
+      "imageStyle": "原木色 + 高端质感"
+    },
+    {
+      "surveyId": "s2",
+      "name": "LiteRoll 旅行瑜伽垫 1.5mm",
+      "priceCny": 139,
+      "rating": 4.5,
+      "reviews": 960,
+      "sellingPoints": "可折叠 / 超轻 0.9kg / 便携",
+      "keywords": [
+        "旅行瑜伽垫",
+        "折叠",
+        "轻薄",
+        "便携"
+      ],
+      "shipping": "国内直发 7–12 天",
+      "badReviews": [
+        "太薄不护膝",
+        "折痕明显"
+      ],
+      "imageStyle": "浅灰 + 展开折叠对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "PureForm NBR 瑜伽垫",
+      "priceCny": 99,
+      "rating": 4.3,
+      "reviews": 3120,
+      "sellingPoints": "便宜大碗 / 加厚 12mm / 多色",
+      "keywords": [
+        "NBR瑜伽垫",
+        "加厚",
+        "便宜",
+        "初学者"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "易划痕",
+        "用久了掉渣"
+      ],
+      "imageStyle": "糖果色多色拼图"
+    }
+  ],
+  "surveys": [
+    {
+      "category": "运动水壶 / 保温杯",
+      "keyword": "保温杯 运动水壶",
+      "opportunities": [
+        "同价位更轻量：32oz 做到 400g 以内",
+        "解决保温痛点：详情页明确标注 24h 保冷测试条件",
+        "优化主图卖点：突出防漏 + 提手 + 杯架适配",
+        "差评高频“有异味”：增加杯盖拆洗说明与内胆检测报告"
+      ],
+      "verdict": "建议做",
+      "notes": "需求稳定、利润空间尚可；重点打“轻量 + 防漏”，避开纯低价竞争。"
+    },
+    {
+      "category": "瑜伽垫",
+      "keyword": "瑜伽垫 TPE",
+      "opportunities": [
+        "差异化方向：10mm 加厚 + 低气味，切初学者人群",
+        "针对“太薄不护膝”差评，主图直接对比 6mm / 10mm",
+        "套装组合：瑜伽垫 + 绑带 + 瑜伽砖，提升客单价"
+      ],
+      "verdict": "观望",
+      "notes": "头部集中、同质化明显；需要更清晰的差异化再放量。"
+    }
+  ]
+}

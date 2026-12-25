@@ -1,0 +1,764 @@
+{
+  "label": "家居日用",
+  "products": [
+    {
+      "sku": "YB-001",
+      "nameZh": "硅胶厨房铲勺套装 6件",
+      "nameEn": "Silicone Kitchen Utensil Set 6-Piece",
+      "spec": "6 件套，耐温 -40℃~230℃",
+      "material": "食品级硅胶 + 木质手柄",
+      "materialEn": "food-grade silicone, wood handle",
+      "weightG": 420,
+      "purchaseCny": 26,
+      "firstLegCny": 5.5,
+      "lastLegCny": 8,
+      "suggestedPriceUsd": 19.99,
+      "supplier": "义乌家常厨具",
+      "tone": "blue",
+      "mark": "壶",
+      "pop": 0.14,
+      "sellingZh": [
+        "不粘锅友好，不刮伤涂层",
+        "耐高温 230℃，可接触热锅",
+        "一体成型，无藏污缝隙",
+        "防滑木柄，握感舒适",
+        "可挂孔设计，收纳省空间"
+      ],
+      "keywordsZh": [
+        "硅胶铲",
+        "厨具套装",
+        "不粘锅",
+        "耐高温"
+      ],
+      "bulletsEn": [
+        "Safe for nonstick cookware — no scratching.",
+        "Heat resistant up to 230°C.",
+        "One-piece design, no hidden crevices.",
+        "Comfortable anti-slip wooden handles.",
+        "Hang holes for easy storage."
+      ],
+      "keywordsEn": [
+        "silicone kitchen utensils",
+        "nonstick safe spatula",
+        "cooking utensil set",
+        "heat resistant kitchen tools",
+        "wood handle spatula"
+      ]
+    },
+    {
+      "sku": "YB-002",
+      "nameZh": "折叠收纳箱 55L",
+      "nameEn": "Foldable Storage Box 55L",
+      "spec": "55L，折叠后 8cm",
+      "material": "PP 塑料 + 牛津布",
+      "materialEn": "PP plastic, Oxford fabric",
+      "weightG": 1100,
+      "purchaseCny": 38,
+      "firstLegCny": 12,
+      "lastLegCny": 15,
+      "suggestedPriceUsd": 29.99,
+      "supplier": "台州塑业",
+      "tone": "teal",
+      "mark": "壶",
+      "pop": 0.08,
+      "sellingZh": [
+        "可折叠，不用时压平收纳",
+        "大容量 55L，衣物被褥都能装",
+        "卡扣结构，承重不变形",
+        "侧面透视窗，内容一目了然",
+        "可堆叠摆放"
+      ],
+      "keywordsZh": [
+        "收纳箱",
+        "折叠",
+        "大容量",
+        "衣物收纳"
+      ],
+      "bulletsEn": [
+        "Folds flat to 8cm when not in use.",
+        "55L capacity for clothes and bedding.",
+        "Snap-on structure holds shape under load.",
+        "Side window shows contents at a glance.",
+        "Stackable design saves space."
+      ],
+      "keywordsEn": [
+        "foldable storage box",
+        "55L storage bin",
+        "collapsible clothes organizer",
+        "stackable storage container"
+      ]
+    },
+    {
+      "sku": "YB-003",
+      "nameZh": "竹制砧板 三件套",
+      "nameEn": "Bamboo Cutting Board Set 3-Piece",
+      "spec": "3 块装，30/25/20cm",
+      "material": "天然竹材",
+      "materialEn": "natural bamboo",
+      "weightG": 1500,
+      "purchaseCny": 45,
+      "firstLegCny": 14,
+      "lastLegCny": 18,
+      "suggestedPriceUsd": 32.99,
+      "supplier": "福建竹制品",
+      "tone": "purple",
+      "mark": "垫",
+      "pop": 0.13,
+      "sellingZh": [
+        "天然竹材，硬度适中不伤刀",
+        "三尺寸分类切配，生熟分开",
+        "带挂孔，沥水快干",
+        "圆角打磨，不刮手",
+        "可当托盘上桌"
+      ],
+      "keywordsZh": [
+        "竹砧板",
+        "切菜板",
+        "三件套",
+        "厨房"
+      ],
+      "bulletsEn": [
+        "Natural bamboo, gentle on knife edges.",
+        "Three sizes for separate prep tasks.",
+        "Hang holes for quick draining.",
+        "Rounded corners, smooth to touch.",
+        "Doubles as a serving tray."
+      ],
+      "keywordsEn": [
+        "bamboo cutting board",
+        "cutting board set",
+        "wooden chopping board",
+        "kitchen bamboo board"
+      ]
+    },
+    {
+      "sku": "YB-004",
+      "nameZh": "真空压缩袋 8件套",
+      "nameEn": "Vacuum Storage Bags 8-Pack",
+      "spec": "8 袋 + 手泵",
+      "material": "PA/PE 复合膜",
+      "materialEn": "PA/PE composite film",
+      "weightG": 600,
+      "purchaseCny": 22,
+      "firstLegCny": 7,
+      "lastLegCny": 9,
+      "suggestedPriceUsd": 17.99,
+      "supplier": "深圳收纳制品",
+      "tone": "pink",
+      "mark": "垫",
+      "pop": 0.05,
+      "sellingZh": [
+        "压缩 75%，衣柜省空间",
+        "双层密封，不漏气",
+        "配手泵，无需电器",
+        "透明可视，找衣服方便",
+        "可反复使用"
+      ],
+      "keywordsZh": [
+        "真空袋",
+        "压缩袋",
+        "收纳",
+        "省空间"
+      ],
+      "bulletsEn": [
+        "Compress bulky items up to 75%.",
+        "Double-seal valve prevents air leak.",
+        "Hand pump included, no electricity needed.",
+        "Transparent for easy identification.",
+        "Reusable season after season."
+      ],
+      "keywordsEn": [
+        "vacuum storage bags",
+        "compression bags",
+        "space saver bags",
+        "clothes vacuum bags"
+      ]
+    },
+    {
+      "sku": "YB-005",
+      "nameZh": "不锈钢保温饭盒 3层",
+      "nameEn": "Stainless Steel Lunch Box 3-Tier",
+      "spec": "3 层 1500ml",
+      "material": "304 不锈钢",
+      "materialEn": "304 stainless steel",
+      "weightG": 720,
+      "purchaseCny": 42,
+      "firstLegCny": 10,
+      "lastLegCny": 13,
+      "suggestedPriceUsd": 31.99,
+      "supplier": "永康五金",
+      "tone": "orange",
+      "mark": "带",
+      "pop": 0.1,
+      "sellingZh": [
+        "三层分格，饭菜汤分开",
+        "304 不锈钢，安全耐用",
+        "密封防漏，包里不洒",
+        "可微波加热（取下盖）",
+        "配便携提手"
+      ],
+      "keywordsZh": [
+        "保温饭盒",
+        "三层",
+        "便当盒",
+        "不锈钢"
+      ],
+      "bulletsEn": [
+        "Three tiers keep meals separate.",
+        "Food-grade 304 stainless steel.",
+        "Leak-proof seal, safe in your bag.",
+        "Microwave safe without lid.",
+        "Comes with a carry handle."
+      ],
+      "keywordsEn": [
+        "stainless steel lunch box",
+        "3 tier bento box",
+        "insulated lunch container",
+        "leakproof food container"
+      ]
+    },
+    {
+      "sku": "YB-006",
+      "nameZh": "可水洗厨房纸巾 12片",
+      "nameEn": "Reusable Kitchen Towels 12-Pack",
+      "spec": "12 片，40×60cm",
+      "material": "超细纤维",
+      "materialEn": "microfiber",
+      "weightG": 480,
+      "purchaseCny": 18,
+      "firstLegCny": 5,
+      "lastLegCny": 7,
+      "suggestedPriceUsd": 14.99,
+      "supplier": "南通纺织",
+      "tone": "green",
+      "mark": "绳",
+      "pop": 0.1,
+      "sellingZh": [
+        "可反复水洗，减少浪费",
+        "强吸水，一擦即干",
+        "不掉毛，不留水痕",
+        "多色区分用途",
+        "柔软不伤器皿"
+      ],
+      "keywordsZh": [
+        "厨房纸巾",
+        "可水洗",
+        "抹布",
+        "超细纤维"
+      ],
+      "bulletsEn": [
+        "Washable and reusable, less waste.",
+        "Highly absorbent, dries fast.",
+        "Lint-free, no water streaks.",
+        "Color-coded for different tasks.",
+        "Soft on dishes and glass."
+      ],
+      "keywordsEn": [
+        "reusable kitchen towels",
+        "microfiber cleaning cloth",
+        "washable dish cloth",
+        "kitchen rags"
+      ]
+    },
+    {
+      "sku": "YB-007",
+      "nameZh": "抽屉分隔收纳盒 8件",
+      "nameEn": "Drawer Organizer Set 8-Piece",
+      "spec": "8 件套，多尺寸",
+      "material": "PP 塑料",
+      "materialEn": "PP plastic",
+      "weightG": 520,
+      "purchaseCny": 20,
+      "firstLegCny": 6,
+      "lastLegCny": 8,
+      "suggestedPriceUsd": 15.99,
+      "supplier": "台州塑业",
+      "tone": "blue",
+      "mark": "轴",
+      "pop": 0.07,
+      "sellingZh": [
+        "抽屉瞬间整齐",
+        "多尺寸组合，灵活搭配",
+        "防滑底垫，不移位",
+        "圆角设计，不刮手",
+        "可叠放收纳"
+      ],
+      "keywordsZh": [
+        "收纳盒",
+        "抽屉分隔",
+        "整理",
+        "多尺寸"
+      ],
+      "bulletsEn": [
+        "Tidy drawers instantly.",
+        "Multiple sizes for flexible layouts.",
+        "Non-slip base keeps organizers in place.",
+        "Rounded edges, safe to handle.",
+        "Stackable when not in use."
+      ],
+      "keywordsEn": [
+        "drawer organizer",
+        "storage organizer set",
+        "drawer dividers",
+        "closet organizer"
+      ]
+    },
+    {
+      "sku": "YB-008",
+      "nameZh": "硅胶保鲜袋 6件",
+      "nameEn": "Reusable Silicone Food Bags 6-Pack",
+      "spec": "6 袋，3 尺寸",
+      "material": "食品级硅胶",
+      "materialEn": "food-grade silicone",
+      "weightG": 390,
+      "purchaseCny": 24,
+      "firstLegCny": 6,
+      "lastLegCny": 8,
+      "suggestedPriceUsd": 18.99,
+      "supplier": "东莞硅胶制品",
+      "tone": "red",
+      "mark": "护",
+      "pop": 0.05,
+      "sellingZh": [
+        "可反复使用，环保省钱",
+        "密封条设计，保鲜更久",
+        "可冷冻可加热",
+        "透明袋身，内容可见",
+        "易清洗，可翻转晾干"
+      ],
+      "keywordsZh": [
+        "保鲜袋",
+        "硅胶",
+        "可重复",
+        "食品级"
+      ],
+      "bulletsEn": [
+        "Reusable, eco-friendly and cost-saving.",
+        "Seal strip keeps food fresh longer.",
+        "Freezer and heat safe.",
+        "Transparent body shows contents.",
+        "Easy to clean and air-dry."
+      ],
+      "keywordsEn": [
+        "reusable silicone bags",
+        "food storage bags",
+        "silicone zip bags",
+        "eco friendly food bags"
+      ]
+    },
+    {
+      "sku": "YB-009",
+      "nameZh": "壁挂式拖把架",
+      "nameEn": "Wall-Mounted Mop Holder",
+      "spec": "2 卡位 + 挂钩",
+      "material": "ABS + 不锈钢",
+      "materialEn": "ABS, stainless steel",
+      "weightG": 280,
+      "purchaseCny": 15,
+      "firstLegCny": 4,
+      "lastLegCny": 6,
+      "suggestedPriceUsd": 12.99,
+      "supplier": "中山五金",
+      "tone": "teal",
+      "mark": "巾",
+      "pop": 0.09,
+      "sellingZh": [
+        "免打孔，粘贴安装",
+        "夹住拖把不滑落",
+        "多挂钩，挂扫把抹布",
+        "节省阳台空间",
+        "承重强，不易脱落"
+      ],
+      "keywordsZh": [
+        "拖把架",
+        "壁挂",
+        "免打孔",
+        "收纳"
+      ],
+      "bulletsEn": [
+        "No drilling, adhesive mounting.",
+        "Strong grip holds mops securely.",
+        "Extra hooks for brooms and cloths.",
+        "Saves balcony and closet space.",
+        "Heavy-duty, stays put."
+      ],
+      "keywordsEn": [
+        "wall mounted mop holder",
+        "mop rack no drilling",
+        "broom holder wall",
+        "cleaning tool organizer"
+      ]
+    },
+    {
+      "sku": "YB-010",
+      "nameZh": "香薰加湿器 500ml",
+      "nameEn": "Aroma Diffuser 500ml",
+      "spec": "500ml，静音",
+      "material": "PP + 陶瓷盖",
+      "materialEn": "PP, ceramic cover",
+      "weightG": 340,
+      "purchaseCny": 32,
+      "firstLegCny": 8,
+      "lastLegCny": 10,
+      "suggestedPriceUsd": 25.99,
+      "supplier": "深圳电器",
+      "tone": "blue",
+      "mark": "包",
+      "pop": 0.08,
+      "sellingZh": [
+        "静音运行，睡觉不扰",
+        "可加精油，香薰两用",
+        "自动断电保护",
+        "七彩氛围灯",
+        "大容量，续航久"
+      ],
+      "keywordsZh": [
+        "加湿器",
+        "香薰",
+        "静音",
+        "卧室"
+      ],
+      "bulletsEn": [
+        "Ultra-quiet operation for bedtime.",
+        "Add essential oils for aromatherapy.",
+        "Auto shut-off when water runs low.",
+        "7-color ambient light.",
+        "500ml tank for long runtime."
+      ],
+      "keywordsEn": [
+        "aroma diffuser",
+        "essential oil diffuser",
+        "quiet humidifier",
+        "bedroom humidifier"
+      ]
+    },
+    {
+      "sku": "YB-011",
+      "nameZh": "折叠晾衣架 落地",
+      "nameEn": "Foldable Clothes Drying Rack",
+      "spec": "落地式，可折叠",
+      "material": "不锈钢 + PP",
+      "materialEn": "stainless steel, PP",
+      "weightG": 1800,
+      "purchaseCny": 58,
+      "firstLegCny": 18,
+      "lastLegCny": 22,
+      "suggestedPriceUsd": 44.99,
+      "supplier": "永康五金",
+      "tone": "purple",
+      "mark": "砖",
+      "pop": 0.03,
+      "sellingZh": [
+        "可折叠，收纳不占地",
+        "不锈钢管，承重强",
+        "多层晾晒，容量大",
+        "带滑轮，移动方便",
+        "防锈耐用"
+      ],
+      "keywordsZh": [
+        "晾衣架",
+        "折叠",
+        "落地",
+        "阳台"
+      ],
+      "bulletsEn": [
+        "Folds flat for easy storage.",
+        "Stainless steel frame, strong load.",
+        "Multi-tier for large laundry loads.",
+        "Built-in wheels for easy moving.",
+        "Rust-resistant and durable."
+      ],
+      "keywordsEn": [
+        "foldable drying rack",
+        "clothes drying rack",
+        "floor laundry rack",
+        "balcony drying stand"
+      ]
+    },
+    {
+      "sku": "YB-012",
+      "nameZh": "密封罐套装 4件",
+      "nameEn": "Airtight Food Containers 4-Pack",
+      "spec": "4 罐，不同容量",
+      "material": "PET 塑料",
+      "materialEn": "PET plastic",
+      "weightG": 900,
+      "purchaseCny": 28,
+      "firstLegCny": 9,
+      "lastLegCny": 11,
+      "suggestedPriceUsd": 22.99,
+      "supplier": "台州塑业",
+      "tone": "teal",
+      "mark": "杯",
+      "pop": 0.08,
+      "sellingZh": [
+        "四卡扣密封，防潮保鲜",
+        "透明罐身，内容可见",
+        "可堆叠，省橱柜空间",
+        "易清洗，不留味",
+        "配标签贴，分类清楚"
+      ],
+      "keywordsZh": [
+        "密封罐",
+        "储物罐",
+        "食品级",
+        "厨房"
+      ],
+      "bulletsEn": [
+        "Four-latch airtight seal.",
+        "Transparent body shows contents.",
+        "Stackable to save cabinet space.",
+        "Easy to clean, no odor retention.",
+        "Label stickers included."
+      ],
+      "keywordsEn": [
+        "airtight food containers",
+        "pantry storage jars",
+        "clear food canisters",
+        "kitchen storage set"
+      ]
+    }
+  ],
+  "competitors": [
+    {
+      "surveyId": "s1",
+      "name": "HomeEssentials 硅胶厨具套装",
+      "priceCny": 129,
+      "rating": 4.6,
+      "reviews": 2800,
+      "sellingPoints": "食品级硅胶 / 不粘锅友好 / 多件套",
+      "keywords": [
+        "硅胶厨具",
+        "不粘锅",
+        "耐高温",
+        "套装"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "手柄偏短",
+        "颜色选择少"
+      ],
+      "imageStyle": "浅色厨房台面场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "KitchenPro 竹制砧板三件套",
+      "priceCny": 158,
+      "rating": 4.7,
+      "reviews": 1950,
+      "sellingPoints": "天然竹 / 三尺寸 / 带挂孔",
+      "keywords": [
+        "竹砧板",
+        "三件套",
+        "厨房"
+      ],
+      "shipping": "海外仓 3-5 天",
+      "badReviews": [
+        "需定期上油",
+        "边缘易开裂"
+      ],
+      "imageStyle": "原木色 + 食材摆盘"
+    },
+    {
+      "surveyId": "s2",
+      "name": "SpaceSaver 折叠收纳箱 55L",
+      "priceCny": 119,
+      "rating": 4.5,
+      "reviews": 3210,
+      "sellingPoints": "可折叠 / 大容量 / 透视窗",
+      "keywords": [
+        "折叠收纳箱",
+        "大容量",
+        "衣物"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "侧板偏软",
+        "卡扣易松"
+      ],
+      "imageStyle": "衣柜整理场景"
+    },
+    {
+      "surveyId": "s2",
+      "name": "NeatHome 真空压缩袋套装",
+      "priceCny": 89,
+      "rating": 4.4,
+      "reviews": 1680,
+      "sellingPoints": "压缩 75% / 配手泵 / 可复用",
+      "keywords": [
+        "真空袋",
+        "压缩袋",
+        "省空间"
+      ],
+      "shipping": "国内直发 7-12 天",
+      "badReviews": [
+        "手泵费力",
+        "个别袋子漏气"
+      ],
+      "imageStyle": "衣柜对比图"
+    },
+    {
+      "surveyId": "s1",
+      "name": "TrailSip 运动水壶 600ml",
+      "priceCny": 69,
+      "rating": 4.3,
+      "reviews": 860,
+      "sellingPoints": "挤压饮水 / 轻量 / 防摔",
+      "keywords": [
+        "运动水壶",
+        "轻便",
+        "挤压",
+        "骑行"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "有塑料味",
+        "刻度易掉色"
+      ],
+      "imageStyle": "透明蓝 + 骑行场景"
+    },
+    {
+      "surveyId": "s1",
+      "name": "PeakDay 智能显示保温杯",
+      "priceCny": 199,
+      "rating": 4.1,
+      "reviews": 540,
+      "sellingPoints": "温度显示 / 保温 12h / 触控盖",
+      "keywords": [
+        "智能保温杯",
+        "温度显示",
+        "大容量"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "显示屏易进水",
+        "价格偏高"
+      ],
+      "imageStyle": "深灰科技感 + 数字温度"
+    },
+    {
+      "surveyId": "s2",
+      "name": "ZenFlow TPE 瑜伽垫 6mm",
+      "priceCny": 189,
+      "rating": 4.8,
+      "reviews": 4120,
+      "sellingPoints": "双面防滑 / 无胶味 / 加宽 68cm",
+      "keywords": [
+        "TPE瑜伽垫",
+        "防滑",
+        "加宽",
+        "无味"
+      ],
+      "shipping": "FBA 美仓发货",
+      "badReviews": [
+        "偏薄（跪膝硌）",
+        "边缘易卷"
+      ],
+      "imageStyle": "莫兰迪绿 + 体式场景"
+    },
+    {
+      "surveyId": "s2",
+      "name": "FlexMat 加厚瑜伽垫 10mm",
+      "priceCny": 129,
+      "rating": 4.6,
+      "reviews": 2380,
+      "sellingPoints": "加厚回弹 / 送绑带 / 性价比",
+      "keywords": [
+        "加厚瑜伽垫",
+        "初学者",
+        "NBR",
+        "回弹"
+      ],
+      "shipping": "海外仓 3–5 天",
+      "badReviews": [
+        "有轻微胶味",
+        "表面易留指甲印"
+      ],
+      "imageStyle": "纯白底 + 厚度对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "EcoGrip 天然橡胶瑜伽垫",
+      "priceCny": 299,
+      "rating": 4.7,
+      "reviews": 1540,
+      "sellingPoints": "天然橡胶 / 干湿防滑 / 环保",
+      "keywords": [
+        "天然橡胶",
+        "防滑",
+        "专业",
+        "环保"
+      ],
+      "shipping": "海外仓 5–7 天",
+      "badReviews": [
+        "偏重",
+        "橡胶味初期明显"
+      ],
+      "imageStyle": "原木色 + 高端质感"
+    },
+    {
+      "surveyId": "s2",
+      "name": "LiteRoll 旅行瑜伽垫 1.5mm",
+      "priceCny": 139,
+      "rating": 4.5,
+      "reviews": 960,
+      "sellingPoints": "可折叠 / 超轻 0.9kg / 便携",
+      "keywords": [
+        "旅行瑜伽垫",
+        "折叠",
+        "轻薄",
+        "便携"
+      ],
+      "shipping": "国内直发 7–12 天",
+      "badReviews": [
+        "太薄不护膝",
+        "折痕明显"
+      ],
+      "imageStyle": "浅灰 + 展开折叠对比"
+    },
+    {
+      "surveyId": "s2",
+      "name": "PureForm NBR 瑜伽垫",
+      "priceCny": 99,
+      "rating": 4.3,
+      "reviews": 3120,
+      "sellingPoints": "便宜大碗 / 加厚 12mm / 多色",
+      "keywords": [
+        "NBR瑜伽垫",
+        "加厚",
+        "便宜",
+        "初学者"
+      ],
+      "shipping": "国内直发 8–15 天",
+      "badReviews": [
+        "易划痕",
+        "用久了掉渣"
+      ],
+      "imageStyle": "糖果色多色拼图"
+    }
+  ],
+  "surveys": [
+    {
+      "category": "厨房收纳小件",
+      "keyword": "硅胶厨具 收纳盒",
+      "opportunities": [
+        "套装组合提升客单价",
+        "差评“手柄偏短”→加长设计",
+        "主图突出不粘锅友好"
+      ],
+      "verdict": "建议做",
+      "notes": "刚需稳定，差异化在细节与套装组合。"
+    },
+    {
+      "category": "折叠收纳用品",
+      "keyword": "折叠收纳箱 真空袋",
+      "opportunities": [
+        "针对“侧板偏软”做加厚版",
+        "透视窗 + 可堆叠是核心卖点",
+        "淡旺季明显，提前备货"
+      ],
+      "verdict": "观望",
+      "notes": "同质化较高，需在承重与耐用上做差异。"
+    }
+  ]
+}
